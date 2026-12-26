@@ -7,7 +7,6 @@ const { execFileSync } = require("node:child_process");
 const root = path.resolve(__dirname, "..");
 const pkg = require(path.join(root, "package.json"));
 const binaries = [
-  "spaceship_darwin_amd64",
   "spaceship_darwin_arm64",
   "spaceship_linux_amd64",
   "spaceship_linux_arm64",

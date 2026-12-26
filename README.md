@@ -9,7 +9,7 @@ npm i -g spaceship-domains-cli
 ```
 
 This installs the `spaceship` command globally. Published npm packages include
-prebuilt binaries for macOS (Apple Silicon and Intel), Linux (x64 and arm64),
+prebuilt binaries for macOS on Apple silicon, Linux (x64 and arm64),
 and Windows (x64); a Go toolchain is not required for these platforms.
 
 ## 2. Create API key in Spaceship
